@@ -1,4 +1,4 @@
-/User/Register
+/User/Register<br />
 /User/Activation
 /User/Resetpassrequest
 /User/Resetpassconfirm
