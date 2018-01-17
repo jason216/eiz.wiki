@@ -1,13 +1,13 @@
 /User/Register<br />
-/User/Activation
-/User/Resetpassrequest
-/User/Resetpassconfirm
-/User/Auth (Login)
-/User/Auth/ThridParty
-/User/Profile/ID
-/User/Registration/
--PersonalDetail
--Plugins
--Payment
--Rest
+/User/Activation<br />
+/User/Resetpassrequest<br />
+/User/Resetpassconfirm<br />
+/User/Auth (Login)<br />
+/User/Auth/ThridParty<br />
+/User/Profile/ID<br />
+/User/Registration/<br />
+-PersonalDetail<br />
+-Plugins<br />
+-Payment<br />
+-Rest<br />
 
