@@ -15,4 +15,10 @@ Example: http://app.eiz.com.au/api/auth/Orders/getOrders?page=1&status=hold
 # API Response:
 ## 1. All status acknowledge represent in response status code
 For a reference: [Click for reference](https://httpstatuses.com/)
-## 2. 
+## 2. Response format:
+### 2xx Success:
+`{
+"data":{***Response data****}
+}`
+### 4xx Error:
+`{"message": Error Message, "errors": array of detailed errors, "status_code": Response error status code}`
